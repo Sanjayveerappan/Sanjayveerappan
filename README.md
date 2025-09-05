@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Sanjay  
 
-<!--
-**Sanjayveerappan/Sanjayveerappan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring **Frontend Developer** passionate about building responsive, user-friendly, and creative web applications.  
+✨ Skilled in **HTML, CSS, JavaScript, React.js**.  
+🌱 Currently learning advanced React and improving UI/UX design skills.  
+🎯 Goal: To create impactful projects that solve real-world problems.  
 
-Here are some ideas to get you started:
+---
+## 🚀 Skills
+- HTML, CSS, JavaScript  
+- React.js, Bootstrap, Tailwind CSS  
+- Git & GitHub  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## 
+
+---
+📫 Reach me at: [sanjayveerapan@gmail.com] | [LinkedIn/sanjayveerappan]  
